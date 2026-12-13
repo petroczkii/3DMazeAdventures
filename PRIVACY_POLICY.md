@@ -28,9 +28,9 @@ How Google uses this information: [How Google uses information from sites or app
 
 Purchases of ball skins and premium maps are processed by Google Play. Google handles your payment information; the app only receives a confirmation that a purchase was made, so that it can unlock the item. See the [Google Privacy Policy](https://policies.google.com/privacy).
 
-**Game engine (Unity)**
+**No analytics or tracking by the app**
 
-The app is made with the Unity engine. Unity may collect technical information about your device and how the app runs (for example device model, operating system and app start events) for diagnostics and analytics, as described in the [Unity Privacy Policy](https://unity.com/legal/privacy-policy).
+The app does not use analytics or crash-reporting services, and it does not track how you play. The only third parties that receive information are Google AdMob (ads) and Google Play (purchases), as described above.
 
 **Your rights**
 
@@ -42,7 +42,7 @@ The app is not directed at children under 13, and I do not knowingly collect per
 
 **Security**
 
-Your game progress stays on your device. Information collected by Google and Unity is handled under their own security practices and privacy policies linked above.
+Your game progress stays on your device. Information collected by Google is handled under Google's own security practices and privacy policy linked above.
 
 **Changes to this policy**
 
