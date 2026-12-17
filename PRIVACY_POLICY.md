@@ -1,8 +1,8 @@
 **Privacy Policy**
 
-Last updated: 2026-12-13
+Last updated: 2026-12-17
 
-3D Maze Adventures ("the app") is a free game with optional in-app purchases, made by Imre Petróczki ("I", "me"). This page explains what information the app uses, who receives it, and the choices you have.
+3D Maze Adventures ("the app") is a free game with optional in-app purchases, made by Imre Petróczki, publishing as ImiGames on Google Play ("I", "me"). This page explains what information the app uses, who receives it, and the choices you have.
 
 **Summary**
 
@@ -50,4 +50,4 @@ I may update this policy from time to time, for example when the app changes. Th
 
 **Contact**
 
-If you have any questions about this privacy policy, contact me at petroczkiimre@gmail.com.
+If you have any questions about this privacy policy, contact me at imigames26@gmail.com.
